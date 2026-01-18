@@ -1,0 +1,85 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{372C05D9-93E3-4596-B442-901D68AAEC72}</ProjectGuid>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">Win32</Platform>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>IATest</AssemblyName>
+    <OutputName>IATest</OutputName>
+    <DefineConstants>MD5=&gt;0%3bStringTheoryLinkMode=&gt;1%3bStringTheoryDllMode=&gt;0%3bjFilesLinkMode=&gt;1%3bjFilesDllMode=&gt;0%3b_JFILES_=&gt;1%3bReflectionLM=&gt;1%3bReflectionDM=&gt;0%3b_ABCDllMode_=&gt;0%3b_ABCLinkMode_=&gt;1</DefineConstants>
+    <Model>Dll</Model>
+    <ApplicationIcon>Sistema.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>True</DebugSymbols>
+    <DebugType>Full</DebugType>
+    <vid>full</vid>
+    <check_stack>True</check_stack>
+    <check_index>True</check_index>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>False</DebugSymbols>
+    <DebugType>None</DebugType>
+    <vid>off</vid>
+    <check_stack>False</check_stack>
+    <check_index>False</check_index>
+    <OutputPath>.\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Library Include="C%25V%25net%25X%25.lib" />
+    <Library Include="libcurl.lib" />
+    <FileDriver Include="ASCII" />
+    <FileDriver Include="DOS" />
+    <FileDriver Include="TOPSPEED" />
+    <Compile Include="EFOCUS.CLW">
+      <Generated>true</Generated>
+    </Compile>
+    <Compile Include="ojmd5.c">
+      <Generated>true</Generated>
+    </Compile>
+    <Compile Include="IATest.clw">
+      <Generated>true</Generated>
+    </Compile>
+    <Compile Include="IATest050.clw">
+      <Generated>true</Generated>
+    </Compile>
+    <Compile Include="IATest078.clw">
+      <Generated>true</Generated>
+    </Compile>
+    <Compile Include="IATest079.clw">
+      <Generated>true</Generated>
+    </Compile>
+    <Compile Include="IATest082.clw">
+      <Generated>true</Generated>
+    </Compile>
+    <Compile Include="IATest083.clw">
+      <Generated>true</Generated>
+    </Compile>
+    <Compile Include="IATest084.clw">
+      <Generated>true</Generated>
+    </Compile>
+    <Compile Include="IATest085.clw">
+      <Generated>true</Generated>
+    </Compile>
+    <Compile Include="IATest086.clw">
+      <Generated>true</Generated>
+    </Compile>
+    <Compile Include="IATest_BC.CLW">
+      <Generated>true</Generated>
+    </Compile>
+    <Compile Include="IATest_BC0.CLW">
+      <Generated>true</Generated>
+    </Compile>
+    <None Include="libcurl.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Generated>True</Generated>
+      <ProjectGenerated>True</ProjectGenerated>
+    </None>
+    <None Include="zlibwapi.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <Generated>True</Generated>
+      <ProjectGenerated>True</ProjectGenerated>
+    </None>
+  </ItemGroup>
+  <Import Project="$(ClarionBinPath)\SoftVelocity.Build.Clarion.targets" />
+</Project>
